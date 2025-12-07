@@ -1,0 +1,93 @@
+========================================
+GIT SETUP GUIDE
+========================================
+
+Your .gitignore is now configured to:
+✅ Exclude all .md files EXCEPT README.md
+✅ Exclude all .pkl model files
+✅ Exclude temporary and cache files
+
+========================================
+TO INITIALIZE GIT REPOSITORY
+========================================
+
+1. Initialize Git:
+   git init
+
+2. Add files:
+   git add .
+
+3. Check what will be committed:
+   git status
+
+4. Commit:
+   git commit -m "Initial commit: Credit Card Fraud Detection project"
+
+5. Add remote (GitHub):
+   git remote add origin <your-github-repo-url>
+
+6. Push:
+   git push -u origin main
+
+========================================
+FILES THAT WILL BE TRACKED
+========================================
+
+✅ README.md (main documentation)
+✅ requirements.txt
+✅ Dockerfile
+✅ .gitignore
+✅ src/*.py (all Python source files)
+✅ api/*.py (FastAPI backend)
+✅ app/*.py (Streamlit frontend)
+✅ notebooks/*.ipynb (Jupyter notebooks)
+✅ Dataset/*.csv (your dataset)
+
+========================================
+FILES THAT WILL BE IGNORED
+========================================
+
+❌ All other .md files (helper docs)
+❌ All .pkl files (trained models)
+❌ __pycache__/ directories
+❌ .ipynb_checkpoints/
+❌ venv/ (virtual environment)
+❌ data/processed/ (processed data)
+❌ *.log files
+
+========================================
+TO INCLUDE SPECIFIC .md FILES
+========================================
+
+If you want to include specific .md files, add to .gitignore:
+
+!QUICKSTART.md
+!PROJECT_GUIDE.md
+
+This will force git to track those files.
+
+========================================
+RECOMMENDED APPROACH
+========================================
+
+For a clean portfolio repository:
+1. Keep only README.md (already done ✅)
+2. All documentation is in README.md
+3. Code and notebooks are tracked
+4. Models are excluded (too large)
+
+For a complete documentation repository:
+1. Uncomment specific .md files in .gitignore
+2. Include: QUICKSTART.md, PROJECT_GUIDE.md
+3. Exclude: helper files like FILES_CREATED.md
+
+========================================
+CURRENT STATUS
+========================================
+
+✅ .gitignore configured
+✅ README.md will be tracked
+✅ All helper .md files will be ignored
+✅ Ready for git init
+
+========================================
